@@ -5,3 +5,4 @@
 *.pdf
 # Add a phone-free CV here later and un-ignore it like this:
 !assets/Akhshan_P_Resume.pdf
+!Resume.pdf
