@@ -18,7 +18,7 @@ window.PORTFOLIO = {
     linkedin: "https://linkedin.com/in/AkhshanAchu",
     // Your photo: put a square image (400px+) at assets/avatar.jpg.
     // Until it exists, a pixel-brain icon is shown instead.
-    avatar: "assets/avatar.jpg",
+    avatar: "avatar.png",
     // Put a copy of your resume WITHOUT your phone number at this path,
     // then the "Download CV" button appears automatically.
     cv: "Resume.pdf",            // e.g. "assets/Akhshan_P_Resume.pdf"
