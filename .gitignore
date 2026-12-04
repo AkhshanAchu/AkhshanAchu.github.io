@@ -1,0 +1,7 @@
+# Keep private files out of the public site:
+# - Resume.pdf contains your phone number
+# - the DATE'27 PSO paper is under double-blind review
+# - other papers are unpublished manuscripts
+*.pdf
+# Add a phone-free CV here later and un-ignore it like this:
+!assets/Akhshan_P_Resume.pdf
