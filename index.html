@@ -1,0 +1,158 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Akhshan P — AI Researcher | Portfolio</title>
+  <meta name="description" content="Akhshan P — AI researcher at Shiv Nadar University Chennai working on reversible hardware, metaheuristic optimisation, computer vision and generative AI.">
+  <meta name="theme-color" content="#07080f">
+  <meta property="og:title" content="Akhshan P — AI Researcher">
+  <meta property="og:description" content="Reversible hardware · Metaheuristic optimisation · Computer vision · Generative AI">
+  <meta property="og:type" content="website">
+  <meta property="og:url" content="https://akhshanachu.github.io">
+  <meta name="twitter:card" content="summary">
+  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 8 8' shape-rendering='crispEdges'%3E%3Cpath fill='%23ffd23f' d='M2 0h4v1H2zM1 1h1v1H1zM6 1h1v1H6zM0 2h8v4H0zM1 6h1v1H1zM6 6h1v1H6zM2 7h4v1H2z'/%3E%3Cpath fill='%23c77d00' d='M2 1h3v1H2zM2 2h1v4H2zM2 6h3v1H2z'/%3E%3C/svg%3E">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=JetBrains+Mono:wght@400;600&family=Press+Start+2P&family=Space+Grotesk:wght@500;700&family=VT323&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+  <script type="application/ld+json">
+  {"@context":"https://schema.org","@type":"Person","name":"Akhshan P","jobTitle":"AI Researcher",
+   "alumniOf":{"@type":"CollegeOrUniversity","name":"Shiv Nadar University Chennai"},
+   "sameAs":["https://github.com/AkhshanAchu","https://linkedin.com/in/AkhshanAchu"]}
+  </script>
+</head>
+<body>
+  <a class="skip" href="#about">Skip to content</a>
+  <div class="crt" aria-hidden="true"></div>
+
+  <!-- ============ TOP BAR ============ -->
+  <header class="topbar" id="topbar">
+    <a class="brand" href="#top" aria-label="Back to top">
+      <span class="brand-icon" data-icon="coin"></span>
+      <span data-pro="AKHSHAN P" data-arc="AKHSHAN.EXE"></span>
+    </a>
+
+    <div class="hud" aria-live="off">
+      <span class="hud-item"><b>1UP</b> <span id="score">000000</span></span>
+      <span class="hud-item hide-sm"><b>HI</b> <span id="hiscore">000000</span></span>
+      <span class="hud-item hide-sm" id="lives" aria-label="3 lives"></span>
+      <button class="hud-btn" id="soundBtn" aria-pressed="false" aria-label="Toggle sound">🔈 OFF</button>
+    </div>
+
+    <nav class="nav" id="nav" aria-label="Sections">
+      <a href="#about"      data-pro="About"        data-arc="PLAYER"></a>
+      <a href="#experience" data-pro="Experience"   data-arc="QUESTS"></a>
+      <a href="#research"   data-pro="Research"     data-arc="BOSSES"></a>
+      <a href="#projects"   data-pro="Projects"     data-arc="LEVELS"></a>
+      <a href="#recent"     data-pro="Recent"       data-arc="NOW PLAYING"></a>
+      <a href="#awards"     data-pro="Awards"       data-arc="HI-SCORES"></a>
+      <a href="#certs" class="nav-certs" data-pro="Certifications" data-arc="BADGES"></a>
+      <a href="#skills"     data-pro="Skills"       data-arc="INVENTORY"></a>
+      <a href="#contact"    data-pro="Contact"      data-arc="CONTINUE"></a>
+    </nav>
+
+    <button class="mode-btn" id="modeBtn" aria-pressed="false" title="Switch theme">
+      <span data-pro="🕹 Arcade mode" data-arc="▣ PRO MODE"></span>
+    </button>
+    <button class="menu-btn" id="menuBtn" aria-expanded="false" aria-controls="nav" aria-label="Menu">☰</button>
+  </header>
+
+  <!-- ============ HERO ============ -->
+  <section class="hero" id="top">
+    <canvas id="swarm" aria-hidden="true"></canvas>
+    <div class="hero-inner">
+      <p class="eyebrow" id="heroOrg"></p>
+      <h1 class="hero-title" id="heroName"></h1>
+      <p class="typed" aria-live="polite"><span id="typed"></span><span class="caret">▌</span></p>
+      <p class="now" id="heroNow"></p>
+      <div class="hero-cta">
+        <a class="btn primary" href="#research" id="startBtn"><span data-pro="View research →" data-arc="▶ PRESS START"></span></a>
+        <a class="btn" id="heroGit" target="_blank" rel="noopener">GitHub</a>
+        <a class="btn" id="heroMail">Email</a>
+      </div>
+    </div>
+    <div class="legend" aria-hidden="true">
+      <span><i style="background:var(--cyan)"></i>Initiator</span>
+      <span><i style="background:var(--mag)"></i>Duelist</span>
+      <span><i style="background:var(--grn)"></i>Controller</span>
+      <span><i style="background:var(--yel)"></i>Sentinel</span>
+      <em>my SnD algorithm, live · move the cursor · click to scatter</em>
+    </div>
+    <p class="boot" data-pro="" data-arc="© 2026 COGNITION LAB · SNU CHENNAI · INSERT COIN"></p>
+  </section>
+
+  <main>
+    <!-- ABOUT -->
+    <section class="section" id="about">
+      <h2 class="sec-title"><span class="kicker" data-pro="01 — About" data-arc="SELECT YOUR PLAYER"></span><span data-pro="Who I am" data-arc="PLAYER SELECT"></span></h2>
+      <div class="about-grid">
+        <article class="panel player reveal" id="playerCard"></article>
+        <div class="reveal">
+          <div class="panel stats"><h3 class="panel-h" data-pro="Focus areas" data-arc="STATS"></h3><div id="stats"></div></div>
+          <div class="saves" id="education"></div>
+        </div>
+      </div>
+    </section>
+
+    <!-- EXPERIENCE -->
+    <section class="section" id="experience">
+      <h2 class="sec-title"><span class="kicker" data-pro="02 — Experience" data-arc="WORLD MAP"></span><span data-pro="Research internships" data-arc="QUEST LOG"></span></h2>
+      <ol class="timeline" id="timeline"></ol>
+    </section>
+
+    <!-- RESEARCH -->
+    <section class="section" id="research">
+      <h2 class="sec-title"><span class="kicker" data-pro="03 — Research" data-arc="WARNING: BOSS AHEAD"></span><span data-pro="Papers & manuscripts" data-arc="BOSS FIGHTS"></span></h2>
+      <div class="papers" id="papers"></div>
+    </section>
+
+    <!-- PROJECTS -->
+    <section class="section" id="projects">
+      <h2 class="sec-title"><span class="kicker" data-pro="04 — Projects" data-arc="INSERT CARTRIDGE"></span><span data-pro="Things I've built" data-arc="LEVEL SELECT"></span></h2>
+      <div class="filters" id="filters" role="toolbar" aria-label="Filter projects"></div>
+      <div class="carts" id="carts"></div>
+    </section>
+
+    <!-- RECENT (live from GitHub) -->
+    <section class="section" id="recent">
+      <h2 class="sec-title"><span class="kicker" data-pro="05 — Live from GitHub" data-arc="LIVE FEED"></span><span data-pro="Recently pushed" data-arc="NOW PLAYING"></span></h2>
+      <div class="recent" id="recentList"></div>
+    </section>
+
+    <!-- AWARDS -->
+    <section class="section" id="awards">
+      <h2 class="sec-title"><span class="kicker" data-pro="06 — Awards" data-arc="TOP PLAYERS"></span><span data-pro="Achievements" data-arc="HI-SCORES"></span></h2>
+      <div class="panel board"><table class="scores"><thead><tr><th>RANK</th><th data-pro="Achievement" data-arc="NAME"></th><th class="hide-sm" data-pro="" data-arc="SCORE"></th></tr></thead><tbody id="scores"></tbody></table></div>
+    </section>
+
+    <!-- CERTS -->
+    <section class="section" id="certs" hidden>
+      <h2 class="sec-title"><span class="kicker" data-pro="07 — Certifications" data-arc="TROPHY CASE"></span><span data-pro="Certifications" data-arc="BADGES UNLOCKED"></span></h2>
+      <div class="filters" id="certFilters"></div>
+      <div class="badges" id="badges"></div>
+    </section>
+
+    <!-- SKILLS -->
+    <section class="section" id="skills">
+      <h2 class="sec-title"><span class="kicker" data-pro="08 — Skills" data-arc="EQUIPMENT"></span><span data-pro="Toolbox" data-arc="INVENTORY"></span></h2>
+      <div class="inventory" id="inventory"></div>
+    </section>
+
+    <!-- CONTACT -->
+    <section class="section contact" id="contact">
+      <h2 class="cont-title"><span data-pro="Let's build something." data-arc="CONTINUE?"></span> <span class="countdown" id="countdown">9</span></h2>
+      <p class="cont-sub" data-pro="Open to research collaborations, PhD positions and ML / hardware roles." data-arc="INSERT COIN TO COLLABORATE"></p>
+      <div class="cont-btns" id="contactBtns"></div>
+    </section>
+  </main>
+
+  <footer class="footer"><span data-pro="© 2026 Akhshan P" data-arc="GAME OVER? NEVER."></span> · <span id="konamiHint">↑↑↓↓←→←→BA</span></footer>
+
+  <div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+  <script src="data.js"></script>
+  <script src="icons.js"></script>
+  <script src="script.js"></script>
+</body>
+</html>
