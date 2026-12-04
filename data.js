@@ -15,7 +15,7 @@ window.PORTFOLIO = {
     email: "akhshanachu@gmail.com",
     github: "https://github.com/AkhshanAchu",
     githubUser: "AkhshanAchu",
-    linkedin: "https://linkedin.com/in/AkhshanAchu",
+    linkedin: "https://www.linkedin.com/in/akhshan-p/",
     // Your photo: put a square image (400px+) at assets/avatar.jpg.
     // Until it exists, a pixel-brain icon is shown instead.
     avatar: "avatar.png",
