@@ -42,11 +42,23 @@ window.PORTFOLIO = {
   ],
 
   EXPERIENCE: [
+    { world: "5-1", org: "Cognition Research Lab, Shiv Nadar University Chennai", role: "Postgraduate Researcher", dates: "May 2025 – Present", icon: "dna",
+      points: [
+        "Hardware acceleration of genome sequence matching with reversible logic: a Smith–Waterman datapath written in SyReC, synthesised to Verilog and run on an AMD Alveo U55C FPGA, with traceback done by running the circuit backwards.",
+        "Parallel string matching with metaheuristics: nine optimisers inside a C++ short-read aligner, with hand-written CUDA kernels and MPI-based parallelisation across reads.",
+        "Reversible-logic versions of swarm optimisers, synthesised to circuits and implemented on FPGA."
+      ]},
     { world: "4-1", org: "NITTTR Chennai", role: "Research Intern", dates: "May 2026 – Present", icon: "wave",
       points: [
         "Camera-free human and weapon detection using WiFi Channel State Information (CSI) from ESP32 sensor nodes.",
         "Signal-processing and deep-learning pipelines on CSI amplitude and phase for presence, activity recognition, fall detection and weapon detection.",
         "Optimised and deployed models for real-time, low-latency inference on edge devices."
+      ]},
+    { world: "3-2", org: "IIT Madras · MeitY project", role: "Project Researcher, Emotional TTS", dates: "", icon: "mic",
+      points: [
+        "Emotional text-to-speech for Indian languages under a MeitY (Government of India) project.",
+        "Modified FastSpeech 2 for emotion: emotion-aware prosody through the duration, pitch and energy predictors.",
+        "Optimised the model for faster inference."
       ]},
     { world: "3-1", org: "IIT Madras", role: "Research Intern", dates: "May 2024 – Aug 2024", icon: "wave",
       points: [
@@ -114,6 +126,7 @@ window.PORTFOLIO = {
     { title: "Metaheuristic Genomic Read Alignment", hook: "Nine optimisers (PSO, GWO, DE, IWO, SnD…) replace Smith–Waterman inside a C++/MPI short-read aligner. Read-level MPI scales 10–20× on 96 threads; a hand-written CUDA backend matches the CPU bit for bit", tags: ["optim", "systems"], icon: "dna", stack: ["C++", "MPI", "CUDA", "Python", "PyTorch"], link: "" },
     { title: "Reversible Grey Wolf Optimizer", hook: "A GWO pack update that runs backwards: any past swarm state is rewound exactly from a tiny leader record. Synthesised from SyReC and built as a full optimiser on an Alveo U55C FPGA", tags: ["hardware", "optim"], icon: "chip", stack: ["SyReC", "Verilog", "Vivado", "Alveo U55C"], link: "" },
     { title: "Search & Destroy", hook: "Novel role-based metaheuristic inspired by tactical-shooter team roles: 4 agent roles explore, exploit, stabilise and refine. 2nd of 9 on CEC-2014 (D = 100)", tags: ["optim"], icon: "target", stack: ["Python", "NumPy", "CEC-2014"], link: "https://github.com/AkhshanAchu/Valo-Algorithm" },
+    { title: "torchmine (on PyPI)", hook: "Open-source helper for plain PyTorch training: summaries, pre-training checks, a trainer, and post-training inspection. pip install torchmine", tags: ["systems"], icon: "coin", stack: ["Python", "PyTorch", "PyPI", "pytest"], link: "https://github.com/AkhshanAchu/torchmine" },
     { title: "SyReC → Verilog", hook: "Turns reversible SyReC circuits into named-port, synthesisable Verilog", tags: ["hardware"], icon: "chip", stack: ["Python", "mqt.syrec", "Verilog"], link: "https://github.com/AkhshanAchu/SyrecConverter" },
     { title: "OptimZoo", hook: "Modular metaheuristic library with benchmark suite and landscape visualisation", tags: ["optim"], icon: "star", stack: ["Python", "NumPy", "Matplotlib"], link: "https://github.com/AkhshanAchu/OptimZoo" },
     { title: "FineTune Studio", hook: "Local full-stack UI to fine-tune, evaluate and serve LLMs on one GPU", tags: ["genai", "systems"], icon: "brain", stack: ["TypeScript", "Unsloth", "PEFT / LoRA", "Ollama"], link: "https://github.com/AkhshanAchu/LLMTrainer" },
@@ -124,7 +137,7 @@ window.PORTFOLIO = {
     { title: "MedFusion", hook: "Multi-encoder medical VLM for VQA and report generation", tags: ["genai", "vision"], icon: "brain", stack: ["PVTv2", "ConvNeXt", "CLIP", "LLaMA-3", "QLoRA"], link: "" },
     { title: "Lung Hybrid Classifier", hook: "Attention U-Net + ConvNeXt/ResNet + Firefly/PSO feature selection for chest X-rays", tags: ["vision", "optim"], icon: "heart", stack: ["PyTorch", "U-Net", "ConvNeXt", "PSO"], link: "https://github.com/AkhshanAchu/Lung-Hybrid-Classification" },
     { title: "WikiArt CRNN-Mamba", hook: "Multi-task art classification with hyperbolic (Poincaré) retrieval", tags: ["vision"], icon: "image", stack: ["EfficientNet", "Bi-GRU", "Mamba"], link: "https://github.com/AkhshanAchu/WikiArt-AR" },
-    { title: "EmotionalTTS", hook: "FastSpeech2-style text-to-speech with emotion-aware prosody", tags: ["genai"], icon: "mic", stack: ["PyTorch", "Transformers", "Audio DSP"], link: "" },
+    { title: "EmotionalTTS", hook: "Emotional text-to-speech for Indian languages, built on a modified FastSpeech 2 and tuned for fast inference (MeitY project, IIT Madras)", tags: ["genai"], icon: "mic", stack: ["PyTorch", "FastSpeech 2", "Audio DSP"], link: "" },
     { title: "MCAM-Net", hook: "Memory-efficient inpainting with Mamba blocks", tags: ["vision", "genai"], icon: "image", stack: ["PyTorch", "Mamba / SSM"], link: "" },
     { title: "UM-ViT Deepfake Detection", hook: "92.15% on WildDeepFake, SP Cup 2024 #12 worldwide", tags: ["vision"], icon: "eye", stack: ["PyTorch", "ViT", "Cross-fusion"], link: "https://github.com/AkhshanAchu/DeepFake-Detection" },
     { title: "Fill-GAN-Net", hook: "Mask-free face inpainting: SAGAN + latent adaptor", tags: ["vision", "genai"], icon: "image", stack: ["PyTorch", "SAGAN", "CelebA"], link: "https://github.com/AkhshanAchu/Fill-GAN-Net" },
