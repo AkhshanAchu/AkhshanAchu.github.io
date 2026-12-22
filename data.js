@@ -126,7 +126,6 @@ window.PORTFOLIO = {
     { title: "Metaheuristic Genomic Read Alignment", hook: "Nine optimisers (PSO, GWO, DE, IWO, SnD…) replace Smith–Waterman inside a C++/MPI short-read aligner. Read-level MPI scales 10–20× on 96 threads; a hand-written CUDA backend matches the CPU bit for bit", tags: ["optim", "systems"], icon: "dna", stack: ["C++", "MPI", "CUDA", "Python", "PyTorch"], link: "" },
     { title: "Reversible Grey Wolf Optimizer", hook: "A GWO pack update that runs backwards: any past swarm state is rewound exactly from a tiny leader record. Synthesised from SyReC and built as a full optimiser on an Alveo U55C FPGA", tags: ["hardware", "optim"], icon: "chip", stack: ["SyReC", "Verilog", "Vivado", "Alveo U55C"], link: "" },
     { title: "Search & Destroy", hook: "Novel role-based metaheuristic inspired by tactical-shooter team roles: 4 agent roles explore, exploit, stabilise and refine. 2nd of 9 on CEC-2014 (D = 100)", tags: ["optim"], icon: "target", stack: ["Python", "NumPy", "CEC-2014"], link: "https://github.com/AkhshanAchu/Valo-Algorithm" },
-    { title: "torchmine (on PyPI)", hook: "Open-source helper for plain PyTorch training: summaries, pre-training checks, a trainer, and post-training inspection. pip install torchmine", tags: ["systems"], icon: "coin", stack: ["Python", "PyTorch", "PyPI", "pytest"], link: "https://github.com/AkhshanAchu/torchmine" },
     { title: "SyReC → Verilog", hook: "Turns reversible SyReC circuits into named-port, synthesisable Verilog", tags: ["hardware"], icon: "chip", stack: ["Python", "mqt.syrec", "Verilog"], link: "https://github.com/AkhshanAchu/SyrecConverter" },
     { title: "OptimZoo", hook: "Modular metaheuristic library with benchmark suite and landscape visualisation", tags: ["optim"], icon: "star", stack: ["Python", "NumPy", "Matplotlib"], link: "https://github.com/AkhshanAchu/OptimZoo" },
     { title: "FineTune Studio", hook: "Local full-stack UI to fine-tune, evaluate and serve LLMs on one GPU", tags: ["genai", "systems"], icon: "brain", stack: ["TypeScript", "Unsloth", "PEFT / LoRA", "Ollama"], link: "https://github.com/AkhshanAchu/LLMTrainer" },
@@ -144,6 +143,20 @@ window.PORTFOLIO = {
     { title: "WhatsApp RAG v2", hook: "Semantic + emotional search over Tanglish chats with a local LLM", tags: ["genai", "systems"], icon: "chat", stack: ["Streamlit", "Ollama", "Sentence-Transformers"], link: "https://github.com/AkhshanAchu/Whatsapp-RAG-v2" },
     { title: "Sim-Evol", hook: "Predator vs prey neural nets that evolve in real time", tags: ["optim"], icon: "gamepad", stack: ["Python", "NumPy", "Pygame", "GA"], link: "https://github.com/AkhshanAchu/Sim-Evol" },
     { title: "Genetic-Parallel", hook: "Genetic algorithm trains an MNIST network, parallelised with OpenMP", tags: ["optim", "systems"], icon: "chip", stack: ["C++17", "OpenMP"], link: "https://github.com/AkhshanAchu/Genetic-Parallel" }
+  ],
+
+  // Published / open-source packages. The version is read live from PyPI.
+  OPENSOURCE: [
+    { name: "torchmine", pypi: "torchmine", icon: "coin", version: "0.1.0", license: "MIT",
+      hook: "A supporter for plain PyTorch training. Not a framework.",
+      points: [
+        "Keeps your own nn.Module, optimizer, loss and DataLoader: nothing is wrapped or replaced.",
+        "summary() for layer shapes and params, doctor() for pre-training checks (gradient flow, NaNs, loader speed).",
+        "A Trainer with AMP and EMA, plus inspect() to see how well the model learned. Every feature works on its own."
+      ],
+      stack: ["Python", "PyTorch", "pytest", "ruff"],
+      github: "https://github.com/AkhshanAchu/torchmine",
+      pypiUrl: "https://pypi.org/project/torchmine/" }
   ],
 
   ACHIEVEMENTS: [

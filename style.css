@@ -345,3 +345,28 @@ body.arcade .toast{border-radius:0;font-size:10px;color:var(--yel);border:3px so
   *,*::before,*::after{animation:none!important;transition:none!important;scroll-behavior:auto!important}
   .reveal,.scores tr.row{opacity:1;transform:none}
 }
+
+/* ================= OPEN SOURCE ================= */
+.oss{display:grid;gap:20px}
+.oss-card{display:flex;flex-direction:column;gap:16px}
+.oss-card:hover{border-color:rgba(57,255,20,.45);box-shadow:0 12px 40px -14px rgba(57,255,20,.3)}
+body.arcade .oss-card:hover{box-shadow:0 0 0 4px var(--grn),8px 8px 0 #000,0 0 24px rgba(57,255,20,.35)}
+.oss-head{display:flex;gap:16px;align-items:center;flex-wrap:wrap}
+.oss-head .px-icon{width:40px;height:40px}
+.oss-title{flex:1;min-width:200px}
+.oss-title h3{font-family:var(--mono);font-size:22px;font-weight:600}
+.oss-title p{color:var(--muted);font-size:15px}
+body.arcade .oss-title h3{font-size:14px;color:var(--grn)}
+body.arcade .oss-title p{font-size:20px}
+.oss-badges{display:flex;gap:6px;flex-wrap:wrap}
+.badge-pypi{color:var(--text)} .badge-pypi b{color:var(--grn);font-weight:600}
+.install{display:flex;align-items:center;justify-content:space-between;gap:12px;background:var(--bg);border:1px solid var(--line);border-radius:10px;padding:10px 12px 10px 16px;max-width:520px}
+.install code{font-family:'JetBrains Mono',ui-monospace,monospace;font-size:14px;color:var(--grn)}
+.install code::before{content:"$ ";color:var(--muted)}
+.copy{font-family:var(--mono);font-size:12px;padding:5px 12px;border:1px solid var(--line);border-radius:7px;color:var(--muted);transition:color .2s,border-color .2s}
+.copy:hover{color:var(--text);border-color:var(--cyan)}
+body.arcade .install{border-radius:0;border:0;box-shadow:inset 0 0 0 3px var(--line)}
+body.arcade .install code{font-family:'VT323',monospace;font-size:22px}
+body.arcade .copy{border-radius:0;font-size:8px;border-width:2px}
+.oss-points{padding-left:20px;color:#c9cde6;display:grid;gap:6px;font-size:15px}
+body.arcade .oss-points{color:var(--text);font-size:20px;list-style:square}

@@ -143,6 +143,44 @@
   });
   renderCarts("all");
 
+  /* ---------------- OPEN SOURCE ---------------- */
+  const OSS = D.OPENSOURCE || [];
+  if (!OSS.length) { $("#opensource").remove(); $('.nav a[href="#opensource"]').remove(); }
+  $("#ossList").innerHTML = OSS.map(o => `
+    <article class="panel oss-card reveal" data-score>
+      <div class="oss-head">
+        ${iconSVG(o.icon, 40)}
+        <div class="oss-title">
+          <h3>${esc(o.name)}</h3>
+          <p>${esc(o.hook)}</p>
+        </div>
+        <div class="oss-badges">
+          ${o.pypi ? `<span class="chip badge-pypi">PyPI <b data-pypi-ver="${esc(o.pypi)}">v${esc(o.version || "")}</b></span>` : ""}
+          ${o.license ? `<span class="chip">${esc(o.license)}</span>` : ""}
+        </div>
+      </div>
+      ${o.pypi ? `<div class="install"><code>pip install ${esc(o.pypi)}</code><button class="copy" data-copy="pip install ${esc(o.pypi)}" aria-label="Copy install command">Copy</button></div>` : ""}
+      <ul class="oss-points">${(o.points || []).map(p => `<li>${esc(p)}</li>`).join("")}</ul>
+      <div class="chips">${(o.stack || []).map(s => `<span class="chip">${esc(s)}</span>`).join("")}</div>
+      <div class="links">
+        ${o.github ? `<a class="btn sm" href="${esc(o.github)}" target="_blank" rel="noopener">GitHub</a>` : ""}
+        ${o.pypiUrl ? `<a class="btn sm" href="${esc(o.pypiUrl)}" target="_blank" rel="noopener">PyPI</a>` : ""}
+      </div>
+    </article>`).join("");
+  $("#ossList").addEventListener("click", e => {
+    const b = e.target.closest(".copy"); if (!b) return;
+    const done = () => { b.textContent = "Copied"; setTimeout(() => b.textContent = "Copy", 1500); beep(880, .06); };
+    if (navigator.clipboard) navigator.clipboard.writeText(b.dataset.copy).then(done, () => toast(b.dataset.copy));
+    else toast(b.dataset.copy);
+  });
+  // live version from PyPI (falls back to the version in data.js)
+  $$("[data-pypi-ver]").forEach(el => {
+    fetch(`https://pypi.org/pypi/${encodeURIComponent(el.dataset.pypiVer)}/json`)
+      .then(r => r.ok ? r.json() : Promise.reject())
+      .then(d => { if (d.info && d.info.version) el.textContent = "v" + d.info.version; })
+      .catch(() => {});
+  });
+
   /* ---------------- RECENT (GitHub API) ---------------- */
   const LANG = { Python: "#3572A5", TypeScript: "#3178c6", "Jupyter Notebook": "#DA5B0B", "C++": "#f34b7d", C: "#555555", HTML: "#e34c26", JavaScript: "#f1e05a" };
   const FALLBACK = [
